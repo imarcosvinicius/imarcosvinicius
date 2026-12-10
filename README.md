@@ -1,6 +1,6 @@
 # Olá, sou o Marcos Vinícius 👋
  
-**Engenheiro de Software Backend | Python · Java · Kotlin | FastAPI · Spring Boot | APIs REST | PostgreSQL | AWS · GCP**
+**Engenheiro de Software Backend | Python · Java · Kotlin · Go | FastAPI · Spring Boot | APIs REST | PostgreSQL | AWS · GCP**
  
 Desenvolvo aplicações backend escaláveis, com foco em código limpo, performance e impacto no negócio. Hoje trabalho na modernização de um sistema legado em Delphi para uma plataforma web no setor cartorário. Antes disso, levei sistemas para produção no agronegócio, do app Android que coleta os dados no campo até a plataforma web onde eles viram informação para o gestor.
  
@@ -14,7 +14,7 @@ Antes do desenvolvimento, atuei com SAP Business One e suporte de TI. Por isso e
  
 | Categoria | Tecnologias |
 |---|---|
-| **Linguagens** | Python 3, Java 17+, Kotlin, TypeScript, SQL |
+| **Linguagens** | Python 3, Java 17+, Kotlin, Go, TypeScript, SQL |
 | **Backend** | FastAPI, Spring Boot 3, Spring Data JPA, Spring Security, Hibernate |
 | **APIs & Segurança** | REST, JWT (RSA), OAuth2 / OIDC, Swagger / OpenAPI |
 | **Frontend** | Angular, JSF |
@@ -37,7 +37,13 @@ Migração de um sistema legado em **Delphi** para uma **plataforma web** voltad
 - Armazenamento de arquivos com **AWS S3** e envio de e-mails com **AWS SES**
 - Persistência em **PostgreSQL**
  
-`Python` `FastAPI` `PostgreSQL` `AWS S3` `AWS SES` `Git` `GitHub`
+**Tri7 Agent (Go):** criei um agente local em **Go** que roda como serviço do Windows nas estações de trabalho e servidores. Ele permite que a plataforma web identifique o terminal de onde vem cada acesso.
+- API HTTP local (health check e dados da máquina: hostname, IP e sistema operacional)
+- Escuta apenas em `localhost`, então fica inacessível pela rede, e tem timeouts de leitura, escrita e ociosidade para proteger os recursos
+- Continua funcionando em redes isoladas ou sem internet, com fallback automático de interface
+- Script de instalação único para a equipe de infraestrutura: modo interativo ou modo silencioso, para deploy em lote via GPO ou PowerShell
+ 
+`Python` `FastAPI` `Go` `PostgreSQL` `AWS S3` `AWS SES` `Windows Service` `Git` `GitHub`
  
 ### 🐂 [Berrante · Software de Gestão Pecuária](https://berrantepecuariamoderna.com.br)
  
@@ -75,4 +81,3 @@ Plataforma de gestão pecuária formada por dois módulos:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO/)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:imarcosvinicius@outlook.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imarcosvinicius)
- 
